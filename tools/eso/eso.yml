@@ -1,13 +1,15 @@
+
+
 apiVersion: argoproj.io/v1alpha1
 kind: Application
 metadata:
   name: external-secrets-operator
   namespace: argocd
 spec:
-  project: platform-tools
+  project: default
   source:
     repoURL: https://charts.external-secrets.io
-    targetRevision: 0.19.2
+    targetRevision: 0.18.2
     chart: external-secrets
     helm:
       releaseName: external-secrets
